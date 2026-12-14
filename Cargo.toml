@@ -1,0 +1,13 @@
+[package]
+name = "tzoff-report"
+version = "0.1.0"
+edition = "2021"
+authors = ["kuyjhl"]
+license = "MIT"
+description = "Report UTC offsets for named time zones at a supplied instant."
+
+[lib]
+name = "tzoff"
+path = "src/lib.rs"
+
+[dependencies]
